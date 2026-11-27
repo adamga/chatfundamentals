@@ -95,4 +95,4 @@ Starting from an **empty folder** with **zero external npm packages**, you used 
 - [x] A hardened `127.0.0.1` `node:http` web server
 - [x] A complete browser observatory with inline SVG icons, GFM Markdown + HTML sanitizer + syntax highlighter, dual Open dialogs, Date/Name sorting, and Dark/Light themes!
 
-👉 **Ready for the next workshop? Continue to the [Advanced Workshop (`workshop/Advanced`)](../Advanced/README.md) to build an Orchestrator + Multi-Agent Team with Custom Skills, add Microsoft Foundry AI Session Handoff Summaries, and package Chronicle into a Windows Desktop App & Installer!**
+👉 **Back to [Workshop Overview (`README.md`)](./README.md) · Ready for the next workshop? Continue to the Chronicle Advanced Workshop to build an Orchestrator + Multi-Agent Team with Custom Skills, add Microsoft Foundry AI Session Handoff Summaries, and package Chronicle into a Windows Desktop App & Installer!**

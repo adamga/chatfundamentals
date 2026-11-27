@@ -24,7 +24,7 @@ In the next **60 minutes**, you are going to team up with GitHub Copilot to buil
 - **Instant Search:** Search across every conversation on your machine in milliseconds.
 - **100% Zero Packages:** Your app will not download *any* third-party `npm` libraries—everything is built cleanly into your own code using standard Node.js and browser JavaScript!
 
-*(Note: Today we are building the core web explorer—no desktop installer and no cloud AI session-summary service yet. Those are saved for the Advanced Workshop!)*
+*(Note: Today we are building the core web explorer—no desktop installer and no cloud AI session-summary service yet. Those are saved for the Advanced Workshop! Want a quick visual tour or one-page cheat sheet? Check out [`content/Participant-Explainer.mp4`](./content/Participant-Explainer.mp4) and [`content/Participant-Quickstart-Guide.md`](./content/Participant-Quickstart-Guide.md), or view the full schedule in [`README.md`](./README.md).)*
 
 ---
 
@@ -51,12 +51,12 @@ Let's test Node.js right now:
 This step is super important—opening your starter folder as the root of VS Code ensures Copilot automatically discovers the instruction file we create in Lab 01!
 
 1. In VS Code, click **File → Open Folder...**
-2. Browse to this repository and select:
+2. Browse to the root of this repository and select:
    ```text
-   workshop/Fundamentals/sampleapp
+   sampleapp
    ```
 3. Click **Select Folder**. (If VS Code asks *"Do you trust the authors of the files in this folder?"*, click **Yes, I trust the authors**.)
-4. Look at the **Explorer** sidebar on the left (`Ctrl+Shift+E`). The folder should be completely empty (except for a tiny `.gitkeep` placeholder if hidden files are shown).
+4. Look at the **Explorer** sidebar on the left (`Ctrl+Shift+E`). The `sampleapp` folder should be completely empty (except for a tiny `.gitkeep` placeholder if hidden files are shown).
 
 ---
 
@@ -74,7 +74,7 @@ This step is super important—opening your starter folder as the root of VS Cod
 ## ✅ Lab 00 Checkpoint
 
 - [x] `node --version` prints `v22` or newer.
-- [x] VS Code is open directly inside `workshop/Fundamentals/sampleapp`.
+- [x] VS Code is open directly inside `sampleapp` (off the repository root).
 - [x] Copilot Chat is set to **Agent** mode with a **Frontier Model** selected.
 
 👉 **Next up: [Lab 01 — Teaching Copilot Your Ground Rules (`copilot-instructions.md`)](./Lab-01-Copilot-Instructions-Zero-Packages.md)**

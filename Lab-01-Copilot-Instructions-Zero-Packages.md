@@ -12,7 +12,7 @@ What happens when outside packages break, get blocked by a school or company fir
 
 VS Code has a special superpower: if you create a file at **`.github/copilot-instructions.md`**, GitHub Copilot automatically reads that file on **every single prompt** and obeys your project rules!
 
-In this lab, we will ask Copilot to create:
+In this lab, inside your open `sampleapp` workspace folder, we will ask Copilot to create:
 1. `.github/copilot-instructions.md` — locking in our **Zero-Package Rule** (Node.js built-in modules + plain browser code only).
 2. `package.json` — tells Node to treat `.js` files as ES modules. Node reads it directly; it does not mean you need a package manager.
 3. `.gitignore` — to keep temporary cache files out of Git.

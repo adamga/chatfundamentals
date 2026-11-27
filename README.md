@@ -12,6 +12,7 @@ No custom agents or frameworks. You run the app and tests with **Node.js 22+** d
 
 - **Workshop Slide Deck (Editable PPTX):** [`content/Fundamentals-Workshop-Deck.pptx`](./content/Fundamentals-Workshop-Deck.pptx) *(18 kid-friendly visual slides)*
 - **Participant Explainer Video (1080p MP4):** [`content/Participant-Explainer.mp4`](./content/Participant-Explainer.mp4) *(lab goals, techniques, 5-step walkthrough & live app preview)*
+- **Participant Quickstart Guide:** [`content/Participant-Quickstart-Guide.md`](./content/Participant-Quickstart-Guide.md) *(one-page cheat sheet & Treasure Hunt)*
 - **Instructor Explainer Video & Deck:** [`content/Instructor-Explainer.mp4`](./content/Instructor-Explainer.mp4) · [`content/Instructor-Delivery-Guide.pptx`](./content/Instructor-Delivery-Guide.pptx) · [`content/Instructor-Delivery-Guide.md`](./content/Instructor-Delivery-Guide.md)
 - **Full Media Kit & Transcripts:** [`content/README.md`](./content/README.md)
 
@@ -31,7 +32,7 @@ No custom agents or frameworks. You run the app and tests with **Node.js 22+** d
 
 ## Golden Tips for Every Lab
 
-1. **Stay inside `workshop/Fundamentals/sampleapp`:** Open *only* that folder in VS Code (`File → Open Folder...`) so Copilot puts every file in the right place and automatically reads `.github/copilot-instructions.md`.
+1. **Stay inside `sampleapp`:** Open *only* the `sampleapp` folder off the repository root in VS Code (`File → Open Folder...`) so Copilot puts every file in the right place and automatically reads `.github/copilot-instructions.md`.
 2. **Use Agent Mode + a Frontier Model:** Make sure the Copilot Chat mode dropdown is set to **Agent** and the model picker is set to **Claude Sonnet 5.5** (or an equivalent frontier GPT or Gemini model).
 3. **Copy, Paste, Watch, Test:** Every lab gives you exact **Copy & Paste Prompts**. Watch Copilot create files and run terminal checks, then run the quick **Test Checkpoint** before moving to the next lab.
 

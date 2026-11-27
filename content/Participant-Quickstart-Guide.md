@@ -7,7 +7,7 @@
 
 ## 🎒 Before You Start (3-Check Backpack!)
 
-1. **VS Code Open** inside `workshop/Fundamentals/sampleapp` *(use **File → Open Folder...** so `sampleapp` is right at the top of Explorer!)*.
+1. **VS Code Open** inside `sampleapp` *(use **File → Open Folder...** and select `sampleapp` off the repository root so `sampleapp` is right at the top of Explorer!)*.
 2. **Node.js v22+** ready (`node --version` in Terminal `` Ctrl+` ``). No npm, npx, or package installs.
 3. **GitHub Copilot Chat** (`Ctrl+Alt+I`) set to **Agent / Autopilot** mode with a **Frontier Model** (**Claude Sonnet 5.5**, **GPT-6.1**, or **Gemini 4**) at standard/**Medium** speed.
 

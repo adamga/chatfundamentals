@@ -32,10 +32,10 @@ These optional maintainer scripts live in [`scripts/`](./scripts/). Recapturing 
 
 ```powershell
 # 1. Re-capture live 1920x1080 screenshots & browser tour from http://127.0.0.1:3210/
-node .\workshop\Fundamentals\content\scripts\capture_app_media.mjs
+node .\content\scripts\capture_app_media.mjs
 
 # 2. Rebuild both native editable PowerPoint decks (.pptx)
-python .\workshop\Fundamentals\content\scripts\build_decks.py
+python .\content\scripts\build_decks.py
 
 # 3. Synthesize / update narration audio via Microsoft Foundry gpt-audio-1.5
 #    (Requires environment variables only when narration text changes or --force is passed; cached WAVs reuse offline.
@@ -45,8 +45,8 @@ $env:FOUNDRY_AUDIO_MODEL    = "gpt-audio-1.5"
 $env:AZURE_TENANT_ID        = "<your-tenant-id>"
 $env:AZURE_CLIENT_ID        = "<your-app-client-id>"
 $env:AZURE_CLIENT_SECRET    = "<your-client-secret>"
-python .\workshop\Fundamentals\content\scripts\generate_tts.py participant instructor
+python .\content\scripts\generate_tts.py participant instructor
 
 # 4. Render 1080p30 motion-graphics MP4 videos with AAC audio & embedded English subtitles
-python .\workshop\Fundamentals\content\scripts\build_videos.py participant instructor
+python .\content\scripts\build_videos.py participant instructor
 ```
