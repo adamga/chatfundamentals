@@ -1,6 +1,6 @@
 # Instructor Delivery & Coaching Guide — Chronicle Fundamentals (60-Min Lab)
 
-This facilitator playbook accompanies **`Fundamentals-Workshop-Deck.pptx`**, **`Instructor-Delivery-Guide.pptx`**, and **`Instructor-Explainer.mp4`**.
+This facilitator playbook accompanies **`Instructor-Explainer.mp4`** and **`Participant-Explainer.mp4`**.
 
 ---
 
@@ -17,7 +17,7 @@ Participants start with **only Visual Studio Code, Node.js v22+, and GitHub Copi
 
 ## 2. 10-Minute Pre-Flight Checklist
 
-1. **Keep the Finish-Line App Running on Port `3210`:** Launch a completed copy (`node --max-old-space-size=8192 src/server.js` → `http://127.0.0.1:3210/`) before learners arrive so you can show the 90-second live demo during Slide 1–3.
+1. **Keep the Finish-Line App Running on Port `3210`:** Launch a completed copy (`node --max-old-space-size=8192 src/server.js` → `http://127.0.0.1:3210/`) before learners arrive so you can show the 90-second live demo during the kickoff intro.
 2. **Verify Workspace Root (`sampleapp`):** Make sure every learner uses **File → Open Folder...** directly on `sampleapp` off the repository root (NOT the repository root itself!). VS Code discovers `.github/copilot-instructions.md` relative to the open workspace root.
 3. **Frontier Model + Standard/`Medium` Reasoning Effort:** Have learners select `Claude Sonnet 5.5`, `GPT-6.1 Sol`, or `Gemini 4` at **standard / Medium** reasoning effort (`High` reasoning effort can turn a snappy 2–3 minute turn into an 8–10 minute wait!).
 4. **Permissions Dropdown:** Inside their empty isolated `sampleapp` folder, setting Permissions to **Assisted** or **Allow all** prevents silent stalls waiting on hidden terminal-run approvals.

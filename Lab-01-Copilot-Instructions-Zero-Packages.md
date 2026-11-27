@@ -12,9 +12,9 @@ What happens when outside packages break, get blocked by a school or company fir
 
 VS Code has a special superpower: if you create a file at **`.github/copilot-instructions.md`**, GitHub Copilot automatically reads that file on **every single prompt** and obeys your project rules!
 
-In this lab, inside your open `sampleapp` workspace folder, we will ask Copilot to create:
-1. `.github/copilot-instructions.md` — locking in our **Zero-Package Rule** (Node.js built-in modules + plain browser code only).
-2. `package.json` — tells Node to treat `.js` files as ES modules. Node reads it directly; it does not mean you need a package manager.
+In this lab, we will ask Copilot to create:
+1. `.github/copilot-instructions.md` — locking in our **Zero-Package Rule** (Node.js built-in modules + plain browser code only) and directing Copilot to put all generated app code in the `sampleapp/` folder off of the root.
+2. `package.json` (in `sampleapp/`) — tells Node to treat `.js` files as ES modules. Node reads it directly; it does not mean you need a package manager.
 3. `.gitignore` — to keep temporary cache files out of Git.
 
 ---
@@ -24,19 +24,20 @@ In this lab, inside your open `sampleapp` workspace folder, we will ask Copilot 
 Copy everything inside the box below, paste it into **Copilot Chat (Agent mode)**, and press **Enter**:
 
 ```text
-We are starting a new local-only Node.js web application called "Chronicle / Chat Explorer" in this workspace (leave any pre-existing notes or files untouched).
+We are starting a new local-only Node.js web application called "Chronicle / Chat Explorer" in this workspace (leave any pre-existing notes, lab Markdown files, or `content/` files untouched).
 
 First, set up our project foundation by creating ONLY these 3 files (do not create `src/` or `public/` files yet—we will build those in upcoming steps):
 
 1. `.github/copilot-instructions.md` with clear, strict coding rules for every future prompt:
-   - NODE ONLY: Do not run npm or npx, add dependencies or devDependencies, or import third-party packages. Design and write every feature directly into our own source code (`src/` and `public/`).
+   - App Folder (`sampleapp/`): Put all generated application code, `package.json`, `src/`, `public/`, and `test/` files in the `sampleapp/` folder off of the repository root (if the VS Code workspace is already opened directly inside `sampleapp/`, place them directly in `sampleapp/` without creating a nested `sampleapp/sampleapp/` folder). Never modify the workshop `.md` lab files or `content/` folder off of the root.
+   - NODE ONLY: Do not run npm or npx, add dependencies or devDependencies, or import third-party packages. Design and write every feature directly into our own source code (`src/` and `public/` inside `sampleapp/`).
    - Backend (`src/`): Use ES modules (`import`/`export`) and ONLY built-in Node.js modules (`node:http`, `node:fs`, `node:fs/promises`, `node:path`, `node:os`, `node:url`, `node:crypto`, `node:child_process`, `node:perf_hooks`).
    - Tests (`test/`): Use ONLY Node's built-in test runner (`node:test` and `node:assert/strict`).
    - Validation: Run `node --check <file>` for each changed JavaScript file and `node --test` once tests exist.
    - Frontend (`public/`): Use plain browser HTML, CSS, JavaScript, inline SVG icons, and our own in-repo Markdown parser, strict DOM allowlist HTML sanitizer, and syntax highlighter. Never load scripts, fonts, or styles from external CDNs or `/vendor/` paths.
    - Read-only & Local Security: Never modify original chat session files on disk, bind the HTTP server strictly to `127.0.0.1`, block cross-origin requests (`403`), and sanitize all rendered HTML.
 
-2. `package.json`:
+2. `package.json` (in `sampleapp/`):
    - `"name": "chat-explorer"`, `"version": "1.0.0"`, `"private": true`, `"type": "module"`
    - `"engines": { "node": ">=22" }`
    - Do NOT include `"scripts"`, `"dependencies"`, or `"devDependencies"`.
@@ -52,7 +53,7 @@ When Copilot finishes, click **Keep** (if prompted to accept file edits).
 
 1. In the VS Code **Explorer** sidebar on the left, click `.github/copilot-instructions.md` to open it.
 2. Read through the rules Copilot wrote. Notice how clear they are!
-3. Also open `package.json` and confirm there is **no `"dependencies"` block** anywhere in the file.
+3. Also open `package.json` (in `sampleapp/`) and confirm there is **no `"dependencies"` block** anywhere in the file.
 
 > 💡 **Kid-Friendly Pro Tip:** From this moment on, look at the **References** toggle at the top of Copilot's replies in Chat—you'll see `.github/copilot-instructions.md` listed automatically on every turn! That means you never have to repeat *"don't use npm packages"* in every single prompt, though reminding it on big tasks keeps it laser-focused.
 
@@ -60,7 +61,7 @@ When Copilot finishes, click **Keep** (if prompted to accept file edits).
 
 ## ✅ Lab 01 Checkpoint
 
-- [x] `.github/copilot-instructions.md` exists and enforces the zero-package rule.
+- [x] `.github/copilot-instructions.md` exists and enforces the zero-package rule and placing all generated app code in `sampleapp/` off of the root.
 - [x] `package.json` exists with `"type": "module"` and has **no `"dependencies"`**.
 - [x] `.gitignore` exists.
 

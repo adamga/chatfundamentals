@@ -8,12 +8,11 @@ No custom agents or frameworks. You run the app and tests with **Node.js 22+** d
 
 ---
 
-## Presentation Decks & Explainer Videos (`content/`)
+## Explainer Videos & Guides (`content/`)
 
-- **Workshop Slide Deck (Editable PPTX):** [`content/Fundamentals-Workshop-Deck.pptx`](./content/Fundamentals-Workshop-Deck.pptx) *(18 kid-friendly visual slides)*
 - **Participant Explainer Video (1080p MP4):** [`content/Participant-Explainer.mp4`](./content/Participant-Explainer.mp4) *(lab goals, techniques, 5-step walkthrough & live app preview)*
 - **Participant Quickstart Guide:** [`content/Participant-Quickstart-Guide.md`](./content/Participant-Quickstart-Guide.md) *(one-page cheat sheet & Treasure Hunt)*
-- **Instructor Explainer Video & Deck:** [`content/Instructor-Explainer.mp4`](./content/Instructor-Explainer.mp4) · [`content/Instructor-Delivery-Guide.pptx`](./content/Instructor-Delivery-Guide.pptx) · [`content/Instructor-Delivery-Guide.md`](./content/Instructor-Delivery-Guide.md)
+- **Instructor Explainer Video & Guide:** [`content/Instructor-Explainer.mp4`](./content/Instructor-Explainer.mp4) · [`content/Instructor-Delivery-Guide.md`](./content/Instructor-Delivery-Guide.md)
 - **Full Media Kit & Transcripts:** [`content/README.md`](./content/README.md)
 
 ---
